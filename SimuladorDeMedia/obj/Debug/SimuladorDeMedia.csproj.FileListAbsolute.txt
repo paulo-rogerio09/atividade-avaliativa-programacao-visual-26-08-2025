@@ -1,0 +1,13 @@
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\bin\Debug\SimuladorDeMedia.exe.config
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\bin\Debug\SimuladorDeMedia.exe
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\bin\Debug\SimuladorDeMedia.pdb
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.csproj.AssemblyReference.cache
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.Form1.resources
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.formularios.FormNotaMinima.resources
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.Properties.Resources.resources
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.csproj.GenerateResource.cache
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.csproj.CoreCompileInputs.cache
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.exe
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.pdb
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.formularios.FormSimularMedia.resources
+C:\Users\paulo\source\repos\SimuladorDeMedia\SimuladorDeMedia\obj\Debug\SimuladorDeMedia.formularios.FormVerificarMedia.resources
